@@ -1,0 +1,274 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif ;
+}
+
+body{
+    background-color: black;
+}
+
+.hero{
+    background-image: 
+    linear-gradient( rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('../Assets/photo/bg.jpg');
+    
+    height:80vh ;
+    width: 100%;
+    /* use one from here  */
+    background-size: cover;
+    /* background-size: max(1300px, 100vw) ; */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+
+}
+
+   
+
+ .logo img{
+    height: auto;
+    width: 150px;
+    position: relative;
+    z-index: 10;
+    padding: 25px;
+}
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+     max-width: 60vw;
+    margin: auto;
+}
+
+@media screen and (max-width: 576px)  {
+    .navbar{
+        max-width: 100vw;
+    }
+    .navbar .common-button{
+        margin:0;
+    }
+    .logo img{
+        width: 120px;
+        height: auto;
+    }
+    .texts{
+        height: 68vh;
+    }
+}
+
+.common-button{
+background-color: red;
+padding: 8px 15px;
+color: #ffffff;
+border-radius: 5px;
+border: none;
+margin: 20px;
+font-weight: 700;
+font-size: 16px;
+}
+
+.english-button{
+    
+    padding: 5px 20px;
+color: #ffffff;
+border-radius: 5px;
+margin-top: 20px;
+font-weight: 700;
+font-size: 16px;
+background-color: transparent;
+border: 2px solid white;
+}
+.texts {
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 69vh;
+    text-align: center;
+    
+   
+
+}
+
+.texts> :first-child{
+    font-size: 45px;
+    font-weight: 900;  
+     
+}
+
+.texts> :nth-child(2){
+    font-weight: 500;
+    font-size: 24px;
+    padding: 20px;
+}
+.texts> :nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+   
+}
+.line{
+    height: 9px;
+    background-color: rgb(73, 73, 73);
+}
+
+.button-get{
+    padding: 15px 30px;
+    font-size: 20px;
+}
+.button-email{
+    padding: 12px 30px;
+    font-size: 20px;
+    border: 2px solid #535353;
+}
+
+.first{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    max-width: 80vw;
+    color: white;
+    margin: auto;
+    align-items: center;
+    /* text-align: center; */
+}
+
+@media screen and (max-width: 600px) {
+    .first{
+        grid-template-columns: repeat(1,1fr);
+        max-width: 60vw;
+    }
+    
+}
+.first-img img{
+    width: 555px;
+    position: relative;
+    z-index: 2;
+}
+
+.first-img {
+    position: relative;
+    
+    
+}
+
+.first-img video {
+        position: absolute;
+    top: 81px;
+    /* right: 270px; */
+    width: 425px;
+    left: 70px;
+    z-index: 1;
+}
+
+.first-texts h2{
+    font-size: 48px;
+    padding: 10px;
+}
+.first-texts h4{
+    font-size: 24px;
+    
+}
+.first-texts{
+    margin: 30px;
+    padding: 30px;
+    
+}
+
+.second .first-texts h2{
+    font-size: 40px;
+}
+
+.other{
+    margin: 100px 0;
+}
+
+/* faq section  */
+.faqbox{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    color: white;
+    max-width: 60vw;
+    background-color: #2d2d2d;
+    margin: 20px auto;
+    padding: 24px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faqbox:hover{
+background-color: rgb(110, 108, 108);
+
+}
+.plus-icon{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 38px;
+}
+
+.faqsec h2{
+color: white;
+text-align: center;
+font-size: 48px;
+
+}
+.faqsec{
+    max-width: 60vw;
+    margin: auto;
+}
+
+.faqfoot{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 50px 50px  50px ;
+    text-align: center;
+}
+
+.faqfoot h3{
+    color: white;
+}
+
+/* .third{
+    margin: 50px 0;
+} */
+
+.footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+
+}
+.footer-item{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+@media screen and (max-width: 600px) {
+   .footer-item{
+    grid-template-columns: repeat(2, 1fr);
+   }
+    
+}
+.footer-item .item{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+   
+}
+.item a{
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    font-size: 14px;
+}
+
+.footer h3{
+    margin: 20px;
+}
